@@ -1,0 +1,9 @@
+emp_id,name,age,department,designation,salary,experience,city,new_salary
+101,Amit Sharma,28,1,Software Engineer,80525.5,4,Bangalore,80525.5
+102,Riya Verma,32,2,HR Manager,72930.38,8,Delhi,72930.38
+103,Rahul Mehta,26,1,Backend Developer,81780.44,3,Pune,81780.44
+104,Sneha Iyer,35,3,Accountant,65000.0,10,Chennai,65000.0
+105,Arjun Singh,29,4,Sales Executive,45000.0,5,Mumbai,45000.0
+106,Neha Gupta,31,1,Frontend Developer,76133.2,6,Bangalore,76133.2
+107,Vikram Rao,38,5,Operations Manager,72000.0,14,Hyderabad,72000.0
+108,Pooja Nair,27,2,HR Executive,51051.26,2,Kochi,51051.26
